@@ -1,0 +1,347 @@
+{
+  "repo": {
+    "description": {
+      "en-US": "Apps Android de Mosqueteroweb: visor de archivos, gasolineras, libreta de hábitos, widget UV y más. Código abierto en https://github.com/mosqueteroweb"
+    },
+    "timestamp": 1796502706000,
+    "categories": {
+      "Sports & Health": {
+        "name": {
+          "en-US": "Sports & Health"
+        }
+      },
+      "Time": {
+        "name": {
+          "en-US": "Time"
+        }
+      },
+      "Writing": {
+        "name": {
+          "en-US": "Writing"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.habitos.libreta": {
+      "metadata": {
+        "added": 1796499090000,
+        "categories": [
+          "Sports & Health",
+          "Time"
+        ],
+        "changelog": "https://github.com/mosqueteroweb/libreta-habitos/blob/main/CHANGELOG.md",
+        "issueTracker": "https://github.com/mosqueteroweb/libreta-habitos/issues",
+        "lastUpdated": 1796502131000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/mosqueteroweb/libreta-habitos",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.habitos.libreta/en-US/phoneScreenshots/1.png",
+                "sha256": "c8af6d1ab9aeddfcb5f3fa27d51f7887c97d8828aba5aef199e2c290fe44b351",
+                "size": 250187
+              },
+              {
+                "name": "/com.habitos.libreta/en-US/phoneScreenshots/2.png",
+                "sha256": "15e7ea313cf1d2791a7b9be82977daee8fcb391c2547088c58d8d749579a22fe",
+                "size": 362494
+              },
+              {
+                "name": "/com.habitos.libreta/en-US/phoneScreenshots/3.png",
+                "sha256": "d8698081caba0977c47efe464bb1305d2548e6fe1b0a616470d95854b0ab4456",
+                "size": 247751
+              }
+            ]
+          }
+        },
+        "authorName": "Mosqueteroweb",
+        "name": {
+          "en-US": "Libreta de hábitos"
+        },
+        "summary": {
+          "en-US": "Tus hábitos de la semana, como en una libreta de cuadros"
+        },
+        "description": {
+          "en-US": "Una fila por hábito y una columna por día, de lunes a domingo. Marcas cada casilla con un ✓ o un ✗ a mano, los días perfectos se pintan de amarillo y cada semana tiene su nota.\n\n* Widget para el escritorio que se adapta al tamaño: resumen del día, lista de hoy o la semana entera, y se marca tocando.\n* Estadísticas cuando quieras verlas: rachas, porcentajes y las últimas 12 semanas.\n* Letra manuscrita, muy legible o la del móvil, en varios tamaños y con negrita.\n* Papel nocturno con el modo oscuro y recordatorio diario opcional.\n\nSin internet ni cuentas: los datos solo están en tu móvil, con copia de seguridad en un archivo."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.habitos.libreta/en-US/icon_DHwOI_HZd4otvs_pFqUbUP7p1jejE4Z60xetkWrVKz0=.png",
+            "sha256": "0c7c0e23f1d9778a2dbecfe916a51b50fee9d637a313867ad317ad916ad52b3d",
+            "size": 15270
+          }
+        },
+        "preferredSigner": "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+      },
+      "versions": {
+        "ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d": {
+          "added": 1796502131000,
+          "file": {
+            "name": "/com.habitos.libreta_7.apk",
+            "sha256": "ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d",
+            "size": 2554383
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.5.1",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516": {
+          "added": 1796499090000,
+          "file": {
+            "name": "/com.habitos.libreta_6.apk",
+            "sha256": "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516",
+            "size": 2562660
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.5.0",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.seguimiento.clases": {
+      "metadata": {
+        "added": 1796500056000,
+        "categories": [
+          "Science & Education",
+          "Writing"
+        ],
+        "issueTracker": "https://github.com/mosqueteroweb/aulix/issues",
+        "lastUpdated": 1796502704000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/mosqueteroweb/aulix",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/1.png",
+                "sha256": "e0bd821602e9e78733703026c9b17e733451f9d23c3179320b34f1c0517285e6",
+                "size": 194621
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/2.png",
+                "sha256": "72d56ab1a51149cd2bbde69ff475e8dd17806a6fc643518bdcb7cb15693b240c",
+                "size": 136529
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/3.png",
+                "sha256": "4470bf40fb1c268ecc73b4838345d8bfce75c742d331305e2ab81efd2a61a945",
+                "size": 215476
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/4.png",
+                "sha256": "080749adb8a34d18370632f46a6b917cb986e18eb90326b79f9d4eb13f1fac4c",
+                "size": 150204
+              }
+            ]
+          }
+        },
+        "authorName": "Mosqueteroweb",
+        "name": {
+          "en-US": "Aulix"
+        },
+        "summary": {
+          "en-US": "Cuaderno del profesor: lo visto en cada clase, ideas y horario"
+        },
+        "description": {
+          "en-US": "Para llevar al día lo que das en cada clase. Al abrirla ves las clases de hoy según tu horario, con lo que apuntaste la última vez de cada módulo para seguir donde lo dejaste.\n\n* Horario semanal de lunes a viernes, 6 horas al día; las horas seguidas del mismo módulo cuentan como una sola clase.\n* Lo visto en cada sesión, con historial por módulo y buscador de texto.\n* Ideas pendientes para las próximas clases y una nota fija siempre a mano.\n* Registro del curso en PDF, útil para la memoria o para preparar el curso siguiente.\n* Asistente para empezar cada curso de cero, guardando antes el anterior.\n* Alarma opcional y copia de seguridad automática cada dos semanas en Descargas.\n\nSin internet ni cuentas: los datos solo están en tu móvil."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.seguimiento.clases/en-US/icon_xu9JOwMI7aRlOy9om97Q36xeweESR3MuY_hPVNF7Y6Q=.png",
+            "sha256": "c6ef493b0308eda4653b2f689bded0dfac5ec1e11247732e63f84f54d17b63a4",
+            "size": 179095
+          }
+        },
+        "preferredSigner": "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+      },
+      "versions": {
+        "3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95": {
+          "added": 1796502704000,
+          "file": {
+            "name": "/com.seguimiento.clases_26.apk",
+            "sha256": "3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95",
+            "size": 11523025
+          },
+          "manifest": {
+            "versionName": "1.2.1",
+            "versionCode": 26,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "40b3ecac2374b04a9a11b7d53397ed6e25c752cff7628bd9d07a4a172735191d": {
+          "added": 1796500056000,
+          "file": {
+            "name": "/com.seguimiento.clases_25.apk",
+            "sha256": "40b3ecac2374b04a9a11b7d53397ed6e25c752cff7628bd9d07a4a172735191d",
+            "size": 11527394
+          },
+          "manifest": {
+            "versionName": "1.2.0",
+            "versionCode": 25,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

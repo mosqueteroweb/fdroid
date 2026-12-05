@@ -1,0 +1,124 @@
+{
+  "repo": {
+    "timestamp": 1796502706000
+  },
+  "packages": {
+    "com.habitos.libreta": {
+      "metadata": {
+        "lastUpdated": 1796502131000
+      },
+      "versions": {
+        "ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d": {
+          "added": 1796502131000,
+          "file": {
+            "name": "/com.habitos.libreta_7.apk",
+            "sha256": "ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d",
+            "size": 2554383
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.5.1",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.seguimiento.clases": {
+      "metadata": {
+        "lastUpdated": 1796502704000
+      },
+      "versions": {
+        "3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95": {
+          "added": 1796502704000,
+          "file": {
+            "name": "/com.seguimiento.clases_26.apk",
+            "sha256": "3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95",
+            "size": 11523025
+          },
+          "manifest": {
+            "versionName": "1.2.1",
+            "versionCode": 26,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

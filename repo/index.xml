@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Apps de Mosqueteroweb" pubkey="308204f9308202e1a003020102020840b66645e83cfd8b300d06092a864886f70d01010b0500302a3110300e060355040b1307462d44726f6964311630140603550403130d6d6f737175657465726f7765623020170d3236313230353137353635385a180f32303534303432323137353635385a302a3110300e060355040b1307462d44726f6964311630140603550403130d6d6f737175657465726f77656230820222300d06092a864886f70d01010105000382020f003082020a0282020100d35e394d083888aa97c81edeba0d9fd89456c840dda3fc08594231ddd793d0ea03f822d8aa56ff29a9fb25c97a8ee0a1faa1fd096990741dc36c12b6fe84b01540b878440bd45d2c9fce4d1105fa3f093387cedc759372c4c3ba0b4399eb6f18881dd3f01442b32aaaf772042361d319269c7ece97a7598a7d442620c83df30f05615a559f8a8123797f4b81cd7397ca75d3581e55f05a4fc37502498b8b335516ed361e4806798a984260fc7297379f4ca523b7faa8f2d4e8d396f52fd6cd6fdbfef3fd3658ef91a6c05c8287f4077e4df3785ca15244bc649716ad01b333719c80b7b3c693904d06dd629ee880b8794a4090ac232728ebbbd8f91840785318c63eaccf0a94cf78772647fbaa37eb9562d12b0e5fb3db65954e587cbc39cf0722121140c373641b7a2ea2e8d9082239e65fb5a71d823a44005f3a71993d7fb0b7edd35566416ce39afed84a454bcc1e4d8df1b3df1b4973630856ef5a9b29a5ae7b49d0f555bd585810b5aea3774209fd1956fa714702d4bc92ba0dd9ce79ad7c2a741678cc70dbb12622884f5e97810cd08f45f89c94b1f36d12147382767c6b7cc076ec378d36ea43b139950563ac5470bdec4dc0a43ce1fdf52f55505e1012bcbb7b8c4ab9de2ab287c50cd88d90a587dd4aeee25138285b47aecaad15eceb7ae5b698dac18985dc43f19b235660a0d28f4bdeefbecffb16748281d1e7690203010001a321301f301d0603551d0e0416041402b89a31281ae6e21408c00c009e65b77f18deb6300d06092a864886f70d01010b0500038202010034650dca9a6a8738e2947f0baf211b16ef60282564d13be4f93c3dd555bdb481300bc1eb0b4dcad22e9eaeb32441c2170cddf3afe3b3045d260a47e59034f8168279148da0eb65118fa130bac0b5518a7c4d5e3a68544f27ba68ff5fa278dca42a0c395a2866ff090f4708ebcf19cf50e40b14ca33b108a4431ff0834932673d6c88bf47fd5a7ffb898ebab5a84d84e31fc853c5c7ef6b39e29948eacbfdb28f302262864768dad670fc228ac2d82406423d76d4c9e9f0d7dc9c26fdb868094dab4fe4d5540be36ab0f0f5ebae15c52c631c767095699841b0b3b7b8cec11054287f45e30afac52dbb1d82cbe36dc6d507dbe79732fc0d0c5228d81905b5e17566372e45b569debbe96c5c6557352ffd982d95eac9c9c518ddf002367921d87e543a38940716114a2e1fab89a0409b5b734ea337f566fb6f13367309f3717bc0e5f78faed7c1f817dc3fca8fd99f5e561fafd755e4f20797d3393d95e2e71632a4eff8d7b6b7051b0173a72cdeb4be035a5828471dfc2a9825510b83b63de31b25713550106f5a5e091916203e630d1528a6e012f506085e000e3150d2fa2e194b3252103f3e9c175a69680acda426935879482ebac9eb7e631c3627498df1c32b3a6646876a00fcb2eddbbb148a12f862d7aab2eeabbee8c3b6e43a04be106b84fab9cc238d351dcd0100e36e164b9f87c3e91f56f2d1c39b175cfc12874850" timestamp="1796502706" url="https://mosqueteroweb.github.io/fdroid/repo" version="20002">
+		<description>Apps Android de Mosqueteroweb: visor de archivos, gasolineras, libreta de hábitos, widget UV y más. Código abierto en https://github.com/mosqueteroweb</description>
+	</repo>
+	<application id="com.seguimiento.clases">
+		<id>com.seguimiento.clases</id>
+		<added>2026-12-05</added>
+		<lastupdated>2026-12-05</lastupdated>
+		<name>Aulix</name>
+		<summary>Cuaderno del profesor: lo visto en cada clase, ideas y horario</summary>
+		<desc>Para llevar al día lo que das en cada clase. Al abrirla ves las clases de hoy según tu horario, con lo que apuntaste la última vez de cada módulo para seguir donde lo dejaste.
+
+* Horario semanal de lunes a viernes, 6 horas al día; las horas seguidas del mismo módulo cuentan como una sola clase.
+* Lo visto en cada sesión, con historial por módulo y buscador de texto.
+* Ideas pendientes para las próximas clases y una nota fija siempre a mano.
+* Registro del curso en PDF, útil para la memoria o para preparar el curso siguiente.
+* Asistente para empezar cada curso de cero, guardando antes el anterior.
+* Alarma opcional y copia de seguridad automática cada dos semanas en Descargas.
+
+Sin internet ni cuentas: los datos solo están en tu móvil.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Science &amp; Education,Writing</categories>
+		<category>Science &amp; Education</category>
+		<web></web>
+		<source>https://github.com/mosqueteroweb/aulix</source>
+		<tracker>https://github.com/mosqueteroweb/aulix/issues</tracker>
+		<author>Mosqueteroweb</author>
+		<marketversion></marketversion>
+		<marketvercode>26</marketvercode>
+		<package>
+			<version>1.2.1</version>
+			<versioncode>26</versioncode>
+			<apkname>com.seguimiento.clases_26.apk</apkname>
+			<hash type="sha256">3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95</hash>
+			<size>11523025</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>8636e42ea855aca85d8a9a59b1ba2db3</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,USE_FULL_SCREEN_INTENT,VIBRATE,WAKE_LOCK,com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+		<package>
+			<version>1.2.0</version>
+			<versioncode>25</versioncode>
+			<apkname>com.seguimiento.clases_25.apk</apkname>
+			<hash type="sha256">40b3ecac2374b04a9a11b7d53397ed6e25c752cff7628bd9d07a4a172735191d</hash>
+			<size>11527394</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>8636e42ea855aca85d8a9a59b1ba2db3</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,USE_FULL_SCREEN_INTENT,VIBRATE,WAKE_LOCK,com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+	<application id="com.gasolineras.app">
+		<id>com.gasolineras.app</id>
+		<added>2026-12-05</added>
+		<lastupdated>2026-12-05</lastupdated>
+		<name>Gass</name>
+		<summary>Gasolineras cercanas y sus precios oficiales en España</summary>
+		<desc>Gass enseña las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atención especial al GLP (autogás).
+
+* Lista ordenada por distancia o precio, y mapa.
+* Filtros por combustible, favoritas y botón para ir con el navegador.
+* Funciona sin conexión con los últimos datos descargados.
+
+Sin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transición Ecológica.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Navigation,Money</categories>
+		<category>Navigation</category>
+		<web></web>
+		<source>https://github.com/mosqueteroweb/gasolineras</source>
+		<tracker>https://github.com/mosqueteroweb/gasolineras/issues</tracker>
+		<changelog>https://github.com/mosqueteroweb/gasolineras/releases</changelog>
+		<author>Mosqueteroweb</author>
+		<marketversion></marketversion>
+		<marketvercode>41</marketvercode>
+		<package>
+			<version>2.2.21</version>
+			<versioncode>41</versioncode>
+			<apkname>com.gasolineras.app_41.apk</apkname>
+			<hash type="sha256">2f6efa7a27544a84137e7546c3f1714cc3b2fd2f319fb5c2bb00d967453cd4e6</hash>
+			<size>21621193</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>cf5875eee11e55b27ce22c96aa42ceef</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,INTERNET,com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a</nativecode>
+		</package>
+		<package>
+			<version>2.2.20</version>
+			<versioncode>40</versioncode>
+			<apkname>com.gasolineras.app_40.apk</apkname>
+			<hash type="sha256">7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08</hash>
+			<size>21621193</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>cf5875eee11e55b27ce22c96aa42ceef</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,INTERNET,com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a</nativecode>
+		</package>
+	</application>
+	<application id="com.habitos.libreta">
+		<id>com.habitos.libreta</id>
+		<added>2026-12-05</added>
+		<lastupdated>2026-12-05</lastupdated>
+		<name>Libreta de hábitos</name>
+		<summary>Tus hábitos de la semana, como en una libreta de cuadros</summary>
+		<desc>Una fila por hábito y una columna por día, de lunes a domingo. Marcas cada casilla con un ✓ o un ✗ a mano, los días perfectos se pintan de amarillo y cada semana tiene su nota.
+
+* Widget para el escritorio que se adapta al tamaño: resumen del día, lista de hoy o la semana entera, y se marca tocando.
+* Estadísticas cuando quieras verlas: rachas, porcentajes y las últimas 12 semanas.
+* Letra manuscrita, muy legible o la del móvil, en varios tamaños y con negrita.
+* Papel nocturno con el modo oscuro y recordatorio diario opcional.
+
+Sin internet ni cuentas: los datos solo están en tu móvil, con copia de seguridad en un archivo.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Sports &amp; Health,Time</categories>
+		<category>Sports &amp; Health</category>
+		<web></web>
+		<source>https://github.com/mosqueteroweb/libreta-habitos</source>
+		<tracker>https://github.com/mosqueteroweb/libreta-habitos/issues</tracker>
+		<changelog>https://github.com/mosqueteroweb/libreta-habitos/blob/main/CHANGELOG.md</changelog>
+		<author>Mosqueteroweb</author>
+		<marketversion></marketversion>
+		<marketvercode>7</marketvercode>
+		<package>
+			<version>1.5.1</version>
+			<versioncode>7</versioncode>
+			<apkname>com.habitos.libreta_7.apk</apkname>
+			<hash type="sha256">ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d</hash>
+			<size>2554383</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>0ccfe5b4d0c76d94b898f72f91119177</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.5.0</version>
+			<versioncode>6</versioncode>
+			<apkname>com.habitos.libreta_6.apk</apkname>
+			<hash type="sha256">077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516</hash>
+			<size>2562660</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>0ccfe5b4d0c76d94b898f72f91119177</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="com.visor.archivos">
+		<id>com.visor.archivos</id>
+		<added>2026-12-05</added>
+		<lastupdated>2026-12-05</lastupdated>
+		<name>Visor</name>
+		<summary>Abre casi cualquier archivo, solo para leer</summary>
+		<desc>Visor abre archivos para leerlos, sin editarlos. No pide permisos ni usa internet.
+
+* Texto y código con colores, JSON, CSV y Markdown.
+* Libros ePub con estantería, lectura vertical o por páginas y lectura en voz alta (también con la pantalla apagada).
+* PDF, con modo oscuro.
+* Documentos, hojas y presentaciones de Office y LibreOffice (DOCX, XLSX, PPTX, ODT, ODS, ODP).
+* Imágenes, partidas de ajedrez en PGN y vista hexadecimal de cualquier archivo.
+
+Se abre desde «Abrir con» o «Compartir» de otras apps, o desde su propia lista de recientes.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Reading,System</categories>
+		<category>Reading</category>
+		<web></web>
+		<source>https://github.com/mosqueteroweb/visor</source>
+		<tracker>https://github.com/mosqueteroweb/visor/issues</tracker>
+		<changelog>https://github.com/mosqueteroweb/visor/releases</changelog>
+		<author>Mosqueteroweb</author>
+		<marketversion></marketversion>
+		<marketvercode>11</marketvercode>
+		<package>
+			<version>0.9.2</version>
+			<versioncode>11</versioncode>
+			<apkname>com.visor.archivos_11.apk</apkname>
+			<hash type="sha256">ceed5a477d9c30a11ee86b9316dd594e9f0c761dd371e4779d4f1db3870b22b2</hash>
+			<size>2417779</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>883cacdbdc4992508c47d098a327a338</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,WAKE_LOCK,com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="com.hermes.widgetuv">
+		<id>com.hermes.widgetuv</id>
+		<added>2026-12-05</added>
+		<lastupdated>2026-12-05</lastupdated>
+		<name>Widget UV</name>
+		<summary>El índice ultravioleta de hoy en el escritorio</summary>
+		<desc>Widgets para la pantalla de inicio con el índice UV actual y el máximo del día, con los colores de la OMS.
+
+* Tres tamaños: 1×1, 2×1 y 2×2, que se adaptan al espacio que les des.
+* Curva del día por horas y consejos de protección.
+* Gasta poca batería: la ubicación se consulta solo un par de veces al día.
+
+Sin anuncios ni rastreadores. Los datos vienen de Open-Meteo y la provincia se obtiene con BigDataCloud.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Science &amp; Education,Theming</categories>
+		<category>Science &amp; Education</category>
+		<web></web>
+		<source>https://github.com/mosqueteroweb/widgetUV</source>
+		<tracker>https://github.com/mosqueteroweb/widgetUV/issues</tracker>
+		<author>Mosqueteroweb</author>
+		<marketversion></marketversion>
+		<marketvercode>11</marketvercode>
+		<package>
+			<version>1.6.0</version>
+			<versioncode>11</versioncode>
+			<apkname>com.hermes.widgetuv_11.apk</apkname>
+			<hash type="sha256">d45c227010340952432f0429a3d665608c0bcb6306726224445fbb1106b1da79</hash>
+			<size>2078117</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>0c0dc6cea8716e7b99b7ea95c5fe2bab</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.hermes.widgetuv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+</fdroid>

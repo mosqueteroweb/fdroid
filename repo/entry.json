@@ -1,0 +1,54 @@
+{
+  "timestamp": 1796502706000,
+  "version": 20002,
+  "index": {
+    "name": "/index-v2.json",
+    "sha256": "0236e5990081f8547ed470634acc908bb701b182358563f7e882c9f430a62c68",
+    "size": 26024,
+    "numPackages": 5
+  },
+  "diffs": {
+    "1796493559000": {
+      "name": "/diff/1796493559000.json",
+      "sha256": "f5320ea9ff2826bce63807d14a855df4a68d685c369191d445021e214a5b8f2d",
+      "size": 16746,
+      "numPackages": 5
+    },
+    "1796495416000": {
+      "name": "/diff/1796495416000.json",
+      "sha256": "233d9c631623443f1d5a67b1c26d67cad064a53c80d5ad0971264072028b585a",
+      "size": 14429,
+      "numPackages": 3
+    },
+    "1796496217000": {
+      "name": "/diff/1796496217000.json",
+      "sha256": "1e3dabdcff48f260143d1bcdcdc6b8800e13c575d8d7527166bcac95679498e5",
+      "size": 12790,
+      "numPackages": 2
+    },
+    "1796499093000": {
+      "name": "/diff/1796499093000.json",
+      "sha256": "9c7fcb89a7701279f29924722450ca18ed51542e30b0df3e67e09f862e9a3c07",
+      "size": 8400,
+      "numPackages": 2
+    },
+    "1796500059000": {
+      "name": "/diff/1796500059000.json",
+      "sha256": "fe10db9fec801ca76a90077de8b4c8030403a22be2da5a35e02fa8ff8527a8e1",
+      "size": 3673,
+      "numPackages": 2
+    },
+    "1796500075000": {
+      "name": "/diff/1796500075000.json",
+      "sha256": "fe10db9fec801ca76a90077de8b4c8030403a22be2da5a35e02fa8ff8527a8e1",
+      "size": 3673,
+      "numPackages": 2
+    },
+    "1796502133000": {
+      "name": "/diff/1796502133000.json",
+      "sha256": "e87ccda71cba60f3e3b9b08c521780eb15ca288f860ca04d467cd13d910cda92",
+      "size": 2052,
+      "numPackages": 1
+    }
+  }
+}
