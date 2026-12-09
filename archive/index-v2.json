@@ -1,0 +1,180 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "My First F-Droid Archive Demo"
+    },
+    "description": {
+      "en-US": "These are the apps that have been archived from the main repo."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "9a3148d4cda5144331157f77daf823d5f2815c29d4a44ef35a757df86b012d77",
+        "size": 182423
+      }
+    },
+    "address": "https://mosqueteroweb.github.io/fdroid/archive",
+    "timestamp": 1796832450000,
+    "categories": {
+      "Money": {
+        "name": {
+          "en-US": "Money"
+        }
+      },
+      "Navigation": {
+        "name": {
+          "en-US": "Navigation"
+        }
+      },
+      "Reading": {
+        "name": {
+          "en-US": "Reading"
+        }
+      },
+      "System": {
+        "name": {
+          "en-US": "System"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "added": 1796493421000,
+        "categories": [
+          "Navigation",
+          "Money"
+        ],
+        "changelog": "https://github.com/mosqueteroweb/gasolineras/releases",
+        "issueTracker": "https://github.com/mosqueteroweb/gasolineras/issues",
+        "lastUpdated": 1796832450000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/mosqueteroweb/gasolineras",
+        "authorName": "Mosqueteroweb",
+        "name": {
+          "en-US": "Gass"
+        },
+        "summary": {
+          "en-US": "Gasolineras cercanas y sus precios oficiales en España"
+        },
+        "description": {
+          "en-US": "Solo gasolineras de España (península, Baleares, Canarias, Ceuta y Melilla).\n\nGass enseña las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atención especial al GLP (autogás).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y botón para ir con el navegador.\n* Funciona sin conexión con los últimos datos descargados.\n* En español e inglés: arranca en el idioma del móvil y se cambia desde el menú.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transición Ecológica."
+        },
+        "preferredSigner": "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+      },
+      "versions": {
+        "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08": {
+          "added": 1796493421000,
+          "file": {
+            "name": "/com.gasolineras.app_40.apk",
+            "sha256": "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08",
+            "size": 21621193
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "2.2.20",
+            "versionCode": 40,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.visor.archivos": {
+      "metadata": {
+        "added": 1796493421000,
+        "categories": [
+          "Reading",
+          "System"
+        ],
+        "changelog": "https://github.com/mosqueteroweb/visor/releases",
+        "issueTracker": "https://github.com/mosqueteroweb/visor/issues",
+        "lastUpdated": 1796819277000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/mosqueteroweb/visor",
+        "authorName": "Mosqueteroweb",
+        "name": {
+          "en-US": "Visor"
+        },
+        "summary": {
+          "en-US": "Abre casi cualquier archivo, solo para leer"
+        },
+        "description": {
+          "en-US": "Visor abre archivos para leerlos, sin editarlos. No pide permisos ni usa internet.\n\n* Texto y código con colores, JSON, CSV y Markdown.\n* Libros ePub con estantería, lectura vertical o por páginas y lectura en voz alta (también con la pantalla apagada).\n* PDF, con modo oscuro.\n* Documentos, hojas y presentaciones de Office y LibreOffice (DOCX, XLSX, PPTX, ODT, ODS, ODP).\n* Imágenes, partidas de ajedrez en PGN y vista hexadecimal de cualquier archivo.\n\nSe abre desde «Abrir con» o «Compartir» de otras apps, o desde su propia lista de recientes."
+        },
+        "preferredSigner": "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+      },
+      "versions": {
+        "ceed5a477d9c30a11ee86b9316dd594e9f0c761dd371e4779d4f1db3870b22b2": {
+          "added": 1796493421000,
+          "file": {
+            "name": "/com.visor.archivos_11.apk",
+            "sha256": "ceed5a477d9c30a11ee86b9316dd594e9f0c761dd371e4779d4f1db3870b22b2",
+            "size": 2417779
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.9.2",
+            "versionCode": 11,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

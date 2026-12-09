@@ -1,0 +1,136 @@
+{
+  "repo": {
+    "timestamp": 1796832450000,
+    "version": 20002,
+    "name": "My First F-Droid Archive Demo",
+    "icon": "icon.png",
+    "description": "These are the apps that have been archived from the main repo.",
+    "address": "https://mosqueteroweb.github.io/fdroid/archive"
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "Mosqueteroweb",
+      "categories": [
+        "Navigation",
+        "Money"
+      ],
+      "changelog": "https://github.com/mosqueteroweb/gasolineras/releases",
+      "suggestedVersionCode": "40",
+      "description": "Solo gasolineras de Espa\u00f1a (pen\u00ednsula, Baleares, Canarias, Ceuta y Melilla).\n\nGass ense\u00f1a las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atenci\u00f3n especial al GLP (autog\u00e1s).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y bot\u00f3n para ir con el navegador.\n* Funciona sin conexi\u00f3n con los \u00faltimos datos descargados.\n* En espa\u00f1ol e ingl\u00e9s: arranca en el idioma del m\u00f3vil y se cambia desde el men\u00fa.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transici\u00f3n Ecol\u00f3gica.",
+      "issueTracker": "https://github.com/mosqueteroweb/gasolineras/issues",
+      "license": "GPL-3.0-only",
+      "name": "Gass",
+      "sourceCode": "https://github.com/mosqueteroweb/gasolineras",
+      "summary": "Gasolineras cercanas y sus precios oficiales en Espa\u00f1a",
+      "added": 1796493421000,
+      "packageName": "com.gasolineras.app",
+      "lastUpdated": 1796832450000
+    },
+    {
+      "authorName": "Mosqueteroweb",
+      "categories": [
+        "Reading",
+        "System"
+      ],
+      "changelog": "https://github.com/mosqueteroweb/visor/releases",
+      "suggestedVersionCode": "11",
+      "description": "Visor abre archivos para leerlos, sin editarlos. No pide permisos ni usa internet.\n\n* Texto y c\u00f3digo con colores, JSON, CSV y Markdown.\n* Libros ePub con estanter\u00eda, lectura vertical o por p\u00e1ginas y lectura en voz alta (tambi\u00e9n con la pantalla apagada).\n* PDF, con modo oscuro.\n* Documentos, hojas y presentaciones de Office y LibreOffice (DOCX, XLSX, PPTX, ODT, ODS, ODP).\n* Im\u00e1genes, partidas de ajedrez en PGN y vista hexadecimal de cualquier archivo.\n\nSe abre desde \u00abAbrir con\u00bb o \u00abCompartir\u00bb de otras apps, o desde su propia lista de recientes.",
+      "issueTracker": "https://github.com/mosqueteroweb/visor/issues",
+      "license": "GPL-3.0-only",
+      "name": "Visor",
+      "sourceCode": "https://github.com/mosqueteroweb/visor",
+      "summary": "Abre casi cualquier archivo, solo para leer",
+      "added": 1796493421000,
+      "packageName": "com.visor.archivos",
+      "lastUpdated": 1796819277000
+    }
+  ],
+  "packages": {
+    "com.gasolineras.app": [
+      {
+        "added": 1796493421000,
+        "apkName": "com.gasolineras.app_40.apk",
+        "hash": "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "packageName": "com.gasolineras.app",
+        "sig": "cf5875eee11e55b27ce22c96aa42ceef",
+        "signer": "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774",
+        "size": 21621193,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 40,
+        "versionName": "2.2.20"
+      }
+    ],
+    "com.visor.archivos": [
+      {
+        "added": 1796493421000,
+        "apkName": "com.visor.archivos_11.apk",
+        "hash": "ceed5a477d9c30a11ee86b9316dd594e9f0c761dd371e4779d4f1db3870b22b2",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.visor.archivos",
+        "sig": "883cacdbdc4992508c47d098a327a338",
+        "signer": "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec",
+        "size": 2417779,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 11,
+        "versionName": "0.9.2"
+      }
+    ]
+  }
+}

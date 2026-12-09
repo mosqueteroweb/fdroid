@@ -1,0 +1,450 @@
+{
+  "repo": {
+    "timestamp": 1796832452000
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "lastUpdated": 1796832450000,
+        "description": {
+          "en-US": "Solo gasolineras de España (península, Baleares, Canarias, Ceuta y Melilla).\n\nGass enseña las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atención especial al GLP (autogás).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y botón para ir con el navegador.\n* Funciona sin conexión con los últimos datos descargados.\n* En español e inglés: arranca en el idioma del móvil y se cambia desde el menú.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transición Ecológica."
+        }
+      },
+      "versions": {
+        "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08": null,
+        "c45959e64bace472c0b21dd89ed8e826d1bab21a60488bb3e43cf628a4ed8b28": {
+          "added": 1796832450000,
+          "file": {
+            "name": "/com.gasolineras.app_43.apk",
+            "sha256": "c45959e64bace472c0b21dd89ed8e826d1bab21a60488bb3e43cf628a4ed8b28",
+            "size": 21712309
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "2.3.1",
+            "versionCode": 43,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "294496ffd5828568d9543aca4c0610254748649e61d19304b7e04069d583a105": {
+          "added": 1796820343000,
+          "file": {
+            "name": "/com.gasolineras.app_42.apk",
+            "sha256": "294496ffd5828568d9543aca4c0610254748649e61d19304b7e04069d583a105",
+            "size": 21711073
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "2.3.0",
+            "versionCode": 42,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.habitos.libreta": {
+      "metadata": {
+        "lastUpdated": 1796818594000
+      },
+      "versions": {
+        "7974ab4955fc4fd0dc113a09137af80876cbd4b7b3ebd7317af3baf5cfaa8563": {
+          "added": 1796818594000,
+          "file": {
+            "name": "/com.habitos.libreta_8.apk",
+            "sha256": "7974ab4955fc4fd0dc113a09137af80876cbd4b7b3ebd7317af3baf5cfaa8563",
+            "size": 2555431
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.6.0",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d": {
+          "added": 1796502131000,
+          "file": {
+            "name": "/com.habitos.libreta_7.apk",
+            "sha256": "ef43b51563796b26533972494bd39088c7944dcdede7b9aca7d36cb85d7f128d",
+            "size": 2554383
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.5.1",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.seguimiento.clases": {
+      "metadata": {
+        "lastUpdated": 1796502704000
+      },
+      "versions": {
+        "3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95": {
+          "added": 1796502704000,
+          "file": {
+            "name": "/com.seguimiento.clases_26.apk",
+            "sha256": "3d16ba3325911ec66c3180383c4a7fb917e194e8c4a66040691ef7bb1b539f95",
+            "size": 11523025
+          },
+          "manifest": {
+            "versionName": "1.2.1",
+            "versionCode": 26,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.visor.archivos": {
+      "metadata": {
+        "lastUpdated": 1796819277000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/1.png",
+                "sha256": "df513d67abf082337b203c34a4b648160766f9ee595f8b6f0c14a1ba235c0b07",
+                "size": 330639
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/2.png",
+                "sha256": "d8da45ab934797e8a50cfea47cb7bbed714de0bbba4ef9f47ffe6c785ba13474",
+                "size": 219568
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/3.png",
+                "sha256": "9eff6b26acaae78bd52972105156cb3834ed74505df0b7217dbe597ad7ec2936",
+                "size": 317144
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/4.png",
+                "sha256": "4accd9c52cfd921f4e25b33335bb4f3d4112acfb6622a4bc69b47bb33dd2af60",
+                "size": 191577
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/5.png",
+                "sha256": "dd124ed63685ea8e0ce6631118d75f24646a1e1f3c5d6f08ce16b80742856bed",
+                "size": 264939
+              }
+            ],
+            "es": [
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/1.png",
+                "sha256": "782ee1c4e4bb1c733ca673eb45c2b70f5e38d09cdcabd0df8d605017ffddd6b1",
+                "size": 334876
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/2.png",
+                "sha256": "d27f06e6663c27184b0854a7d20c49baa767654495175c96114484c510772356",
+                "size": 234293
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/3.png",
+                "sha256": "204b8636c7e3b55728da00b02a3079cd6a9f8f51aedb23595ab02653f1b4cdc4",
+                "size": 216729
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/4.png",
+                "sha256": "98b9adf18f4d78bc2d4324e894467b89e31240686ed832e0e97a28cfe5ddf658",
+                "size": 212164
+              }
+            ]
+          }
+        }
+      },
+      "versions": {
+        "ceed5a477d9c30a11ee86b9316dd594e9f0c761dd371e4779d4f1db3870b22b2": null,
+        "b228e4427c0e3bf79579a1aa026945f599b994ed54f63e6853af0102fab57069": {
+          "added": 1796819277000,
+          "file": {
+            "name": "/com.visor.archivos_14.apk",
+            "sha256": "b228e4427c0e3bf79579a1aa026945f599b994ed54f63e6853af0102fab57069",
+            "size": 2297295
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.1.0",
+            "versionCode": 14,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "f4859956b82579320935c613af666c16562ab68c057f6eb9d115c660c01d2150": {
+          "added": 1796774592000,
+          "file": {
+            "name": "/com.visor.archivos_13.apk",
+            "sha256": "f4859956b82579320935c613af666c16562ab68c057f6eb9d115c660c01d2150",
+            "size": 2434163
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.0",
+            "versionCode": 13,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "02fe242263aba693e1dcdbece75c611277db788e304758ea4a420c85fdbfe273": {
+          "added": 1796680294000,
+          "file": {
+            "name": "/com.visor.archivos_12.apk",
+            "sha256": "02fe242263aba693e1dcdbece75c611277db788e304758ea4a420c85fdbfe273",
+            "size": 2417779
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.9.3",
+            "versionCode": 12,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

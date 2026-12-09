@@ -1,0 +1,60 @@
+{
+  "repo": {
+    "timestamp": 1796832452000
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "lastUpdated": 1796832450000,
+        "description": {
+          "en-US": "Solo gasolineras de España (península, Baleares, Canarias, Ceuta y Melilla).\n\nGass enseña las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atención especial al GLP (autogás).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y botón para ir con el navegador.\n* Funciona sin conexión con los últimos datos descargados.\n* En español e inglés: arranca en el idioma del móvil y se cambia desde el menú.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transición Ecológica."
+        }
+      },
+      "versions": {
+        "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08": null,
+        "c45959e64bace472c0b21dd89ed8e826d1bab21a60488bb3e43cf628a4ed8b28": {
+          "added": 1796832450000,
+          "file": {
+            "name": "/com.gasolineras.app_43.apk",
+            "sha256": "c45959e64bace472c0b21dd89ed8e826d1bab21a60488bb3e43cf628a4ed8b28",
+            "size": 21712309
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "2.3.1",
+            "versionCode": 43,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

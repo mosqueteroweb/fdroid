@@ -1,0 +1,88 @@
+{
+  "repo": {
+    "timestamp": 1796832450000,
+    "categories": {
+      "Money": {
+        "name": {
+          "en-US": "Money"
+        }
+      },
+      "Navigation": {
+        "name": {
+          "en-US": "Navigation"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "added": 1796493421000,
+        "categories": [
+          "Navigation",
+          "Money"
+        ],
+        "changelog": "https://github.com/mosqueteroweb/gasolineras/releases",
+        "issueTracker": "https://github.com/mosqueteroweb/gasolineras/issues",
+        "lastUpdated": 1796832450000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/mosqueteroweb/gasolineras",
+        "authorName": "Mosqueteroweb",
+        "name": {
+          "en-US": "Gass"
+        },
+        "summary": {
+          "en-US": "Gasolineras cercanas y sus precios oficiales en España"
+        },
+        "description": {
+          "en-US": "Solo gasolineras de España (península, Baleares, Canarias, Ceuta y Melilla).\n\nGass enseña las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atención especial al GLP (autogás).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y botón para ir con el navegador.\n* Funciona sin conexión con los últimos datos descargados.\n* En español e inglés: arranca en el idioma del móvil y se cambia desde el menú.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transición Ecológica."
+        },
+        "preferredSigner": "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+      },
+      "versions": {
+        "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08": {
+          "added": 1796493421000,
+          "file": {
+            "name": "/com.gasolineras.app_40.apk",
+            "sha256": "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08",
+            "size": 21621193
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "2.2.20",
+            "versionCode": 40,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
