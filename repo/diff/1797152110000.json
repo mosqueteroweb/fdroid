@@ -1,0 +1,62 @@
+{
+  "repo": {
+    "timestamp": 1797504500000
+  },
+  "packages": {
+    "com.habitos.libreta": {
+      "metadata": {
+        "lastUpdated": 1797504498000
+      },
+      "versions": {
+        "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516": null,
+        "055939301de9f9b02d83478da99172d76a1cc7049d95c2be2edfae447d20a54e": {
+          "added": 1797504498000,
+          "file": {
+            "name": "/com.habitos.libreta_9.apk",
+            "sha256": "055939301de9f9b02d83478da99172d76a1cc7049d95c2be2edfae447d20a54e",
+            "size": 2555427
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.7.0",
+            "versionCode": 9,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

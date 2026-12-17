@@ -1,0 +1,195 @@
+{
+  "repo": {
+    "timestamp": 1797504500000
+  },
+  "packages": {
+    "com.habitos.libreta": {
+      "metadata": {
+        "lastUpdated": 1797504498000
+      },
+      "versions": {
+        "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516": null,
+        "055939301de9f9b02d83478da99172d76a1cc7049d95c2be2edfae447d20a54e": {
+          "added": 1797504498000,
+          "file": {
+            "name": "/com.habitos.libreta_9.apk",
+            "sha256": "055939301de9f9b02d83478da99172d76a1cc7049d95c2be2edfae447d20a54e",
+            "size": 2555427
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.7.0",
+            "versionCode": 9,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.visor.archivos": {
+      "metadata": {
+        "lastUpdated": 1797152108000
+      },
+      "versions": {
+        "b228e4427c0e3bf79579a1aa026945f599b994ed54f63e6853af0102fab57069": null,
+        "f4859956b82579320935c613af666c16562ab68c057f6eb9d115c660c01d2150": null,
+        "02fe242263aba693e1dcdbece75c611277db788e304758ea4a420c85fdbfe273": null,
+        "dbb725f12318cefb45e59bbc598267ea2364fd47a9337914ab2373206ec6cc76": {
+          "added": 1797152108000,
+          "file": {
+            "name": "/com.visor.archivos_17.apk",
+            "sha256": "dbb725f12318cefb45e59bbc598267ea2364fd47a9337914ab2373206ec6cc76",
+            "size": 2297059
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.1.3",
+            "versionCode": 17,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "997056bc329feb4de9bb769966f2fee053b0db6841326a2564afd648ee0a4d86": {
+          "added": 1797151168000,
+          "file": {
+            "name": "/com.visor.archivos_16.apk",
+            "sha256": "997056bc329feb4de9bb769966f2fee053b0db6841326a2564afd648ee0a4d86",
+            "size": 2297291
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.1.2",
+            "versionCode": 16,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "742a9db019e90b54dd5b4dc0cc39fd6a4005e4ee9a5a7caff232b0b7600c0a86": {
+          "added": 1797112593000,
+          "file": {
+            "name": "/com.visor.archivos_15.apk",
+            "sha256": "742a9db019e90b54dd5b4dc0cc39fd6a4005e4ee9a5a7caff232b0b7600c0a86",
+            "size": 2297295
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.1.1",
+            "versionCode": 15,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

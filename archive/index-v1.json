@@ -1,0 +1,316 @@
+{
+  "repo": {
+    "timestamp": 1797504498000,
+    "version": 20002,
+    "name": "My First F-Droid Archive Demo",
+    "icon": "icon.png",
+    "description": "These are the apps that have been archived from the main repo.",
+    "address": "https://mosqueteroweb.github.io/fdroid/archive"
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "Mosqueteroweb",
+      "categories": [
+        "Navigation",
+        "Money"
+      ],
+      "changelog": "https://github.com/mosqueteroweb/gasolineras/releases",
+      "suggestedVersionCode": "40",
+      "description": "Solo gasolineras de Espa\u00f1a (pen\u00ednsula, Baleares, Canarias, Ceuta y Melilla).\n\nGass ense\u00f1a las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atenci\u00f3n especial al GLP (autog\u00e1s).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y bot\u00f3n para ir con el navegador.\n* Funciona sin conexi\u00f3n con los \u00faltimos datos descargados.\n* En espa\u00f1ol e ingl\u00e9s: arranca en el idioma del m\u00f3vil y se cambia desde el men\u00fa.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transici\u00f3n Ecol\u00f3gica.",
+      "issueTracker": "https://github.com/mosqueteroweb/gasolineras/issues",
+      "license": "GPL-3.0-only",
+      "name": "Gass",
+      "sourceCode": "https://github.com/mosqueteroweb/gasolineras",
+      "summary": "Gasolineras cercanas y sus precios oficiales en Espa\u00f1a",
+      "added": 1796493421000,
+      "packageName": "com.gasolineras.app",
+      "lastUpdated": 1796832450000
+    },
+    {
+      "authorName": "Mosqueteroweb",
+      "categories": [
+        "Sports & Health",
+        "Time"
+      ],
+      "changelog": "https://github.com/mosqueteroweb/libreta-habitos/blob/main/CHANGELOG.md",
+      "suggestedVersionCode": "6",
+      "description": "Una fila por h\u00e1bito y una columna por d\u00eda, de lunes a domingo. Marcas cada casilla con un \u2713 o un \u2717 a mano, los d\u00edas perfectos se pintan de amarillo y cada semana tiene su nota.\n\n* Widget para el escritorio que se adapta al tama\u00f1o: resumen del d\u00eda, lista de hoy o la semana entera, y se marca tocando.\n* Estad\u00edsticas cuando quieras verlas: rachas, porcentajes y las \u00faltimas 12 semanas.\n* Letra manuscrita, muy legible o la del m\u00f3vil, en varios tama\u00f1os y con negrita.\n* Papel nocturno con el modo oscuro y recordatorio diario opcional.\n\nSin internet ni cuentas: los datos solo est\u00e1n en tu m\u00f3vil, con copia de seguridad en un archivo.",
+      "issueTracker": "https://github.com/mosqueteroweb/libreta-habitos/issues",
+      "license": "GPL-3.0-only",
+      "name": "Libreta de h\u00e1bitos",
+      "sourceCode": "https://github.com/mosqueteroweb/libreta-habitos",
+      "summary": "Tus h\u00e1bitos de la semana, como en una libreta de cuadros",
+      "added": 1796499090000,
+      "packageName": "com.habitos.libreta",
+      "lastUpdated": 1797504498000
+    },
+    {
+      "authorName": "Mosqueteroweb",
+      "categories": [
+        "Reading",
+        "System"
+      ],
+      "changelog": "https://github.com/mosqueteroweb/visor/releases",
+      "suggestedVersionCode": "14",
+      "description": "Visor abre archivos para leerlos, sin editarlos. No pide permisos ni usa internet.\n\n* Texto y c\u00f3digo con colores, JSON, CSV y Markdown.\n* Libros ePub con estanter\u00eda, lectura vertical o por p\u00e1ginas y lectura en voz alta (tambi\u00e9n con la pantalla apagada).\n* PDF, con modo oscuro.\n* Documentos, hojas y presentaciones de Office y LibreOffice (DOCX, XLSX, PPTX, ODT, ODS, ODP).\n* Im\u00e1genes, partidas de ajedrez en PGN y vista hexadecimal de cualquier archivo.\n\nSe abre desde \u00abAbrir con\u00bb o \u00abCompartir\u00bb de otras apps, o desde su propia lista de recientes.",
+      "issueTracker": "https://github.com/mosqueteroweb/visor/issues",
+      "license": "GPL-3.0-only",
+      "name": "Visor",
+      "sourceCode": "https://github.com/mosqueteroweb/visor",
+      "summary": "Abre casi cualquier archivo, solo para leer",
+      "added": 1796493421000,
+      "packageName": "com.visor.archivos",
+      "lastUpdated": 1797152108000
+    }
+  ],
+  "packages": {
+    "com.gasolineras.app": [
+      {
+        "added": 1796493421000,
+        "apkName": "com.gasolineras.app_40.apk",
+        "hash": "7a8c52b7b63c9388b64da290f230d2a493507f4f89f9a33b0b39560c21323e08",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "packageName": "com.gasolineras.app",
+        "sig": "cf5875eee11e55b27ce22c96aa42ceef",
+        "signer": "68a1531afbc6de0f84ac61eaf990579a4f867c261e168a53579abd09214f3774",
+        "size": 21621193,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "com.gasolineras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 40,
+        "versionName": "2.2.20"
+      }
+    ],
+    "com.habitos.libreta": [
+      {
+        "added": 1796499090000,
+        "apkName": "com.habitos.libreta_6.apk",
+        "hash": "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.habitos.libreta",
+        "sig": "0ccfe5b4d0c76d94b898f72f91119177",
+        "signer": "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781",
+        "size": 2562660,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 6,
+        "versionName": "1.5.0"
+      }
+    ],
+    "com.visor.archivos": [
+      {
+        "added": 1796819277000,
+        "apkName": "com.visor.archivos_14.apk",
+        "hash": "b228e4427c0e3bf79579a1aa026945f599b994ed54f63e6853af0102fab57069",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.visor.archivos",
+        "sig": "883cacdbdc4992508c47d098a327a338",
+        "signer": "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec",
+        "size": 2297295,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 14,
+        "versionName": "1.1.0"
+      },
+      {
+        "added": 1796774592000,
+        "apkName": "com.visor.archivos_13.apk",
+        "hash": "f4859956b82579320935c613af666c16562ab68c057f6eb9d115c660c01d2150",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.visor.archivos",
+        "sig": "883cacdbdc4992508c47d098a327a338",
+        "signer": "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec",
+        "size": 2434163,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 13,
+        "versionName": "1.0.0"
+      },
+      {
+        "added": 1796680294000,
+        "apkName": "com.visor.archivos_12.apk",
+        "hash": "02fe242263aba693e1dcdbece75c611277db788e304758ea4a420c85fdbfe273",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.visor.archivos",
+        "sig": "883cacdbdc4992508c47d098a327a338",
+        "signer": "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec",
+        "size": 2417779,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 12,
+        "versionName": "0.9.3"
+      },
+      {
+        "added": 1796493421000,
+        "apkName": "com.visor.archivos_11.apk",
+        "hash": "ceed5a477d9c30a11ee86b9316dd594e9f0c761dd371e4779d4f1db3870b22b2",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.visor.archivos",
+        "sig": "883cacdbdc4992508c47d098a327a338",
+        "signer": "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec",
+        "size": 2417779,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 11,
+        "versionName": "0.9.2"
+      }
+    ]
+  }
+}

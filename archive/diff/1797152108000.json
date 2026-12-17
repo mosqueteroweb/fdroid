@@ -1,0 +1,93 @@
+{
+  "repo": {
+    "timestamp": 1797504498000,
+    "categories": {
+      "Sports & Health": {
+        "name": {
+          "en-US": "Sports & Health"
+        }
+      },
+      "Time": {
+        "name": {
+          "en-US": "Time"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.habitos.libreta": {
+      "metadata": {
+        "added": 1796499090000,
+        "categories": [
+          "Sports & Health",
+          "Time"
+        ],
+        "changelog": "https://github.com/mosqueteroweb/libreta-habitos/blob/main/CHANGELOG.md",
+        "issueTracker": "https://github.com/mosqueteroweb/libreta-habitos/issues",
+        "lastUpdated": 1797504498000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/mosqueteroweb/libreta-habitos",
+        "authorName": "Mosqueteroweb",
+        "name": {
+          "en-US": "Libreta de hábitos"
+        },
+        "summary": {
+          "en-US": "Tus hábitos de la semana, como en una libreta de cuadros"
+        },
+        "description": {
+          "en-US": "Una fila por hábito y una columna por día, de lunes a domingo. Marcas cada casilla con un ✓ o un ✗ a mano, los días perfectos se pintan de amarillo y cada semana tiene su nota.\n\n* Widget para el escritorio que se adapta al tamaño: resumen del día, lista de hoy o la semana entera, y se marca tocando.\n* Estadísticas cuando quieras verlas: rachas, porcentajes y las últimas 12 semanas.\n* Letra manuscrita, muy legible o la del móvil, en varios tamaños y con negrita.\n* Papel nocturno con el modo oscuro y recordatorio diario opcional.\n\nSin internet ni cuentas: los datos solo están en tu móvil, con copia de seguridad en un archivo."
+        },
+        "preferredSigner": "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+      },
+      "versions": {
+        "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516": {
+          "added": 1796499090000,
+          "file": {
+            "name": "/com.habitos.libreta_6.apk",
+            "sha256": "077436df0e37729f1caff972829f9b7c77ea155366e71d078ba6610c26d01516",
+            "size": 2562660
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.5.0",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
