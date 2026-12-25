@@ -1,0 +1,62 @@
+{
+  "antiFeatures": {},
+  "apksigner": "/opt/homebrew/share/android-commandlinetools/build-tools/36.1.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/homebrew/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798212457193,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "ed0a9860793ad84a6260ccdff12d5b2ccec60b8b",
+    "isDirty": true,
+    "modifiedFiles": [
+      "metadata/com.seguimiento.clases.yml",
+      "metadata/com.seguimiento.clases/en-US/phoneScreenshots/1.png",
+      "metadata/com.seguimiento.clases/en-US/phoneScreenshots/2.png",
+      "metadata/com.seguimiento.clases/en-US/phoneScreenshots/3.png",
+      "metadata/com.seguimiento.clases/en-US/phoneScreenshots/4.png"
+    ],
+    "untrackedFiles": [
+      "metadata/com.seguimiento.clases/en-US/changelogs/28.txt",
+      "metadata/com.seguimiento.clases/en-US/phoneScreenshots/5.png",
+      "metadata/com.seguimiento.clases/es/changelogs/28.txt"
+    ]
+  },
+  "jarsigner": "/opt/homebrew/opt/openjdk@17/bin/jarsigner",
+  "keytool": "/opt/homebrew/opt/openjdk@17/bin/keytool",
+  "needsUpdate": [
+    "com.gasolineras.app",
+    "com.habitos.libreta",
+    "com.hermes.widgetuv",
+    "com.seguimiento.clases",
+    "com.visor.archivos"
+  ],
+  "noPackages": [
+    "com.gasolineras.app",
+    "com.habitos.libreta"
+  ],
+  "noUpdateCheck": [
+    "com.gasolineras.app",
+    "com.habitos.libreta",
+    "com.hermes.widgetuv",
+    "com.seguimiento.clases",
+    "com.visor.archivos"
+  ],
+  "stages": {
+    "archive_old_apks archive": 1798212451980,
+    "delete_disabled_builds": 1798212451598,
+    "index.make archive": 1798212451981,
+    "index.make repo": 1798212455212,
+    "prepare_apps archive": 1798212451981,
+    "prepare_apps repo": 1798212454021,
+    "process_apks": 1798212451598,
+    "read_added_date_from_all_apks": 1798212451980,
+    "remove_apks": 1798212451978,
+    "scan_repo_files": 1798212451976
+  },
+  "startTimestamp": 1798208851000,
+  "subcommand": "update"
+}

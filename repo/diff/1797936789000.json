@@ -1,0 +1,588 @@
+{
+  "repo": {
+    "timestamp": 1798212455000
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.gasolineras.app/en-US/phoneScreenshots/1.png",
+                "sha256": "0476bfdc2058fd83bf2805d798eed782780b221bb4ac8a670b7c18a615b111ec",
+                "size": 209782
+              },
+              {
+                "name": "/com.gasolineras.app/en-US/phoneScreenshots/2.png",
+                "sha256": "123344d75f17a6cae0e4cd9c4a4066e13836cd7e404f478d7c8a5da844c7a692",
+                "size": 1954730
+              }
+            ],
+            "es": [
+              {
+                "name": "/com.gasolineras.app/es/phoneScreenshots/1.png",
+                "sha256": "3ae55144785b152f9555adb65f833027534eb2f6f2cfca4d38468e3955ca7639",
+                "size": 237531
+              },
+              {
+                "name": "/com.gasolineras.app/es/phoneScreenshots/2.png",
+                "sha256": "f94d7b3c790d29412b305730eee4ae275024659e1db00413774713e8cd0b2be6",
+                "size": 1917744
+              }
+            ]
+          }
+        },
+        "summary": {
+          "en-US": "Nearby petrol stations in Spain and their official prices",
+          "es": "Gasolineras cercanas y sus precios oficiales en España"
+        },
+        "description": {
+          "en-US": "Petrol stations in Spain only (mainland, Balearic and Canary Islands, Ceuta and Melilla).\n\nGass shows the petrol stations around you with the official prices published by the Spanish Ministry, with special attention to LPG (autogas).\n\n* List sorted by distance or price, and a map.\n* Fuel filters, favourites and a button to start navigation.\n* Works offline with the last downloaded data.\n* If the Ministry's price service fails, it uses the data from its website, the Geoportal.\n* In English and Spanish: it starts in your phone's language and you can switch from the menu.\n\nNo ads or trackers. Prices come from the open data of Spain's Ministry for the Ecological Transition.\n",
+          "es": "Solo gasolineras de España (península, Baleares, Canarias, Ceuta y Melilla).\n\nGass enseña las gasolineras que tienes cerca con los precios oficiales del Ministerio, con atención especial al GLP (autogás).\n\n* Lista ordenada por distancia o precio, y mapa.\n* Filtros por combustible, favoritas y botón para ir con el navegador.\n* Funciona sin conexión con los últimos datos descargados.\n* Si falla el servicio de precios del Ministerio, usa los de su web, el Geoportal.\n* En español e inglés: arranca en el idioma del móvil y se cambia desde el menú.\n\nSin anuncios ni rastreadores. Los precios vienen de los datos abiertos del Ministerio para la Transición Ecológica.\n"
+        }
+      }
+    },
+    "com.habitos.libreta": {
+      "metadata": {
+        "lastUpdated": 1797937797000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.habitos.libreta/en-US/phoneScreenshots/1.png",
+                "sha256": "948bd650dab5e5bf7a8c24c92af2d10f20fe8c0d637c30f7745a0d9272643264",
+                "size": 269980
+              },
+              {
+                "name": "/com.habitos.libreta/en-US/phoneScreenshots/2.png",
+                "sha256": "b537f6f81b14fd7752bdc04b24b4eb4b211ed3c28a7507d15f14304045c40da4",
+                "size": 355605
+              },
+              {
+                "name": "/com.habitos.libreta/en-US/phoneScreenshots/3.png",
+                "sha256": "afc721536e4e45a3ce214ece6770b7272f488284d00e96c906501a38867ba4f8",
+                "size": 240879
+              }
+            ],
+            "es": [
+              {
+                "name": "/com.habitos.libreta/es/phoneScreenshots/1.png",
+                "sha256": "17e4575643f11afd279c566d3fb36ae1df7a1c4501c4775cd56326aeed3aa594",
+                "size": 264526
+              },
+              {
+                "name": "/com.habitos.libreta/es/phoneScreenshots/2.png",
+                "sha256": "dc5a3cef345b5b5a9beb852747aba3389a4bb49f6ca620e8ec328c39c239ede8",
+                "size": 363327
+              },
+              {
+                "name": "/com.habitos.libreta/es/phoneScreenshots/3.png",
+                "sha256": "54adb1fb75891bf82eb854dc9a2fe106255187e3466323ecfb00e4270f00b6d0",
+                "size": 239677
+              }
+            ]
+          }
+        },
+        "name": {
+          "en-US": "Habit Notebook",
+          "es": "Libreta de hábitos"
+        },
+        "summary": {
+          "en-US": "Your weekly habits on a squared notebook page",
+          "es": "Tus hábitos de la semana, como en una libreta de cuadros"
+        },
+        "description": {
+          "en-US": "One row per habit and one column per day, Monday to Sunday. Tick each box with a hand-drawn ✓ or ✗; perfect days turn yellow and every week has its own note.\n\n* Resizable home-screen widget: today's summary, today's list or the whole week, ticked with a tap.\n* When the week ends, habits done 5 days or more get a green box, and those done 3 or fewer a dashed orange underline.\n* Statistics when you want them: streaks, percentages and the last 12 weeks.\n* Handwritten, highly legible or system font, in several sizes and with bold.\n* Night paper in dark mode and an optional daily reminder.\n\nNo internet, no accounts: your data stays on your phone, with backups to a file.\n\nThe app is in English and Spanish: tap the flag to switch.\n",
+          "es": "Una fila por hábito y una columna por día, de lunes a domingo. Marcas cada casilla con un ✓ o un ✗ a mano, los días perfectos se pintan de amarillo y cada semana tiene su nota.\n\n* Widget para el escritorio que se adapta al tamaño: resumen del día, lista de hoy o la semana entera, y se marca tocando.\n* Al cerrar la semana, los hábitos de 5 días o más llevan un recuadro verde, y los de 3 o menos, un subrayado naranja discontinuo.\n* Estadísticas cuando quieras verlas: rachas, porcentajes y las últimas 12 semanas.\n* Letra manuscrita, muy legible o la del móvil, en varios tamaños y con negrita.\n* Papel nocturno con el modo oscuro y recordatorio diario opcional.\n* En español y en inglés: se cambia tocando la bandera.\n\nSin internet ni cuentas: los datos solo están en tu móvil, con copia de seguridad en un archivo.\n"
+        }
+      },
+      "versions": {
+        "055939301de9f9b02d83478da99172d76a1cc7049d95c2be2edfae447d20a54e": null,
+        "75979594ecb3907ee72f3521b72d9bc4fcba4ff0c86e5bdf9bb468e97bf0f5a1": {
+          "added": 1797937797000,
+          "file": {
+            "name": "/com.habitos.libreta_12.apk",
+            "sha256": "75979594ecb3907ee72f3521b72d9bc4fcba4ff0c86e5bdf9bb468e97bf0f5a1",
+            "size": 2571811
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.0.0",
+            "versionCode": 12,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "ad0c3c9b7378548eefa255ca579ef34050dc8e827c2f6fdfd02fa2ba394d1781"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.habitos.libreta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.hermes.widgetuv": {
+      "metadata": {
+        "lastUpdated": 1797963549000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.hermes.widgetuv/en-US/phoneScreenshots/1.png",
+                "sha256": "a124285020960fbde83067e701a5eeac5c374d85c9c830179cf29639f15d226d",
+                "size": 163698
+              },
+              {
+                "name": "/com.hermes.widgetuv/en-US/phoneScreenshots/2.png",
+                "sha256": "2e1cfa3e90502ef2b995fb2b17a0fb48cd548dfe2d662b8c818a5aadcc0a1762",
+                "size": 1157784
+              }
+            ],
+            "es": [
+              {
+                "name": "/com.hermes.widgetuv/es/phoneScreenshots/1.png",
+                "sha256": "dc431bc2a8f6019f4228b5d81b75033720e5b72c315f97e7f85534c77fd779e4",
+                "size": 157020
+              },
+              {
+                "name": "/com.hermes.widgetuv/es/phoneScreenshots/2.png",
+                "sha256": "82f775fe18f571af9ddf88f951b76593f02d65b44f586cb4e513e823a15dff7b",
+                "size": 1164315
+              }
+            ]
+          }
+        },
+        "summary": {
+          "en-US": "When to protect yourself from the sun today",
+          "es": "A qué horas protegerte del sol hoy"
+        },
+        "description": {
+          "en-US": "It tells you from when to when you need to protect yourself from the sun today, in the app and on your home screen: that is when the UV index reaches 3 or more, the value from which the WHO recommends protection.\n\n* Three widgets, 1×1, 2×1 and 2×2, that adapt to the space you give them.\n* Hour-by-hour curve of the day, tomorrow's forecast and a piece of advice.\n* Your approximate location or the town you choose.\n* Low battery use: the forecast is downloaded twice a day and your location is only read when you open the app.\n* In English and Spanish.\n\nNo ads or trackers. Data comes from Open-Meteo. The name of the place comes from Android or, if that fails, from BigDataCloud.\n",
+          "es": "Dice de qué hora a qué hora tienes que protegerte del sol hoy, en la app y en la pantalla de inicio: es cuando el índice UV llega a 3 o más, el valor desde el que la OMS recomienda protegerse.\n\n* Tres widgets: 1×1, 2×1 y 2×2, que se adaptan al espacio que les des.\n* Curva del día por horas, previsión de mañana y un consejo.\n* Tu ubicación aproximada o la ciudad que elijas.\n* Gasta poca batería: la previsión se descarga dos veces al día y la ubicación solo se consulta al abrir la app.\n* En español e inglés.\n\nSin anuncios ni rastreadores. Los datos vienen de Open-Meteo. El nombre del lugar lo da Android y, si falla, BigDataCloud.\n"
+        }
+      },
+      "versions": {
+        "80a7deb8144840c815839d01b484d94f8649b397b628415e62a6372dca113baa": {
+          "added": 1797963549000,
+          "file": {
+            "name": "/com.hermes.widgetuv_14.apk",
+            "sha256": "80a7deb8144840c815839d01b484d94f8649b397b628415e62a6372dca113baa",
+            "size": 2192137
+          },
+          "manifest": {
+            "versionName": "2.0.1",
+            "versionCode": 14,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "02088b931d621243b32aa335c33f3e923d46744249c720cb475622866fb84b1a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.hermes.widgetuv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• The app now finds you indoors: if a new position takes too long, it uses the one your phone already knows.\n• Faster updates when your phone already knows where you are.\n• Automatic downloads keep the place of the last time you opened the app.\n• If it cannot find you, it says why and has a button to fix it.\n",
+            "es": "• La app ya te encuentra dentro de casa: si la posición nueva tarda, usa la que el móvil ya conoce.\n• Se actualiza antes cuando el móvil ya sabe dónde estás.\n• Las descargas automáticas conservan el lugar de la última vez que abriste la app.\n• Si no te encuentra, dice por qué y tiene un botón para arreglarlo.\n"
+          }
+        },
+        "66921ddce9c34c9733ea2ffc9e4f633ce721fc740a4549f574472d5ccdf14640": {
+          "added": 1797939090000,
+          "file": {
+            "name": "/com.hermes.widgetuv_13.apk",
+            "sha256": "66921ddce9c34c9733ea2ffc9e4f633ce721fc740a4549f574472d5ccdf14640",
+            "size": 2189565
+          },
+          "manifest": {
+            "versionName": "2.0.0",
+            "versionCode": 13,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "02088b931d621243b32aa335c33f3e923d46744249c720cb475622866fb84b1a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.hermes.widgetuv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Protection hours: the app and all three widgets tell you when to protect yourself.\n• Curve of the day: touch it to see the index of each hour.\n• Tomorrow's forecast.\n• You can choose a town by hand, in its local time.\n• Offline, it uses the last forecast and tells you if it is from yesterday.\n• A single piece of advice, based on the rest of the day.\n• Widgets are no longer cut off with large text.\n",
+            "es": "• Horas de protección: la app y los tres widgets dicen de qué hora a qué hora protegerte.\n• Curva del día: tócala para ver el índice de cada hora.\n• Previsión de mañana.\n• Puedes elegir una ciudad a mano, con su hora local.\n• Sin conexión usa la última previsión y avisa si es de ayer.\n• Un solo consejo, según lo que queda de día.\n• Los widgets no se cortan con la letra grande.\n"
+          }
+        }
+      }
+    },
+    "com.seguimiento.clases": {
+      "metadata": {
+        "lastUpdated": 1798212451000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/1.png",
+                "sha256": "f042fbfe62590c083c5fa4b9a6177101a8d1f30c2813a8bdc0e6678b734543ff",
+                "size": 200144
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/2.png",
+                "sha256": "129ddb0ad22b8ca9b0107efb82f5ddd56400d921fd38318b00c41218215d9d9a",
+                "size": 137507
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/3.png",
+                "sha256": "89ef6ee112807f280fc3f0e92584ac0898d5379a64b32cf234ff90c787a1e7e0",
+                "size": 211649
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/4.png",
+                "sha256": "7e98be1adaf3b0a56ab1ef945fc927f42ad07a064271ed92cb14c6c51ba91b8e",
+                "size": 153327
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/5.png",
+                "sha256": "cadcef0855c20d7ec46a92e05e3f0d9c290444cb22f89707d0689c2b8b312252",
+                "size": 310888
+              }
+            ]
+          }
+        },
+        "summary": {
+          "en-US": "Teacher's notebook: what each class covered, ideas and timetable",
+          "es": "Cuaderno del profesor: lo visto en cada clase, ideas y horario"
+        },
+        "description": {
+          "en-US": "Keep track of what you teach in every class. When you open it you see today's classes from your timetable, together with what you noted last time for each subject, so you can pick up where you left off.\n\n* Weekly timetable, Monday to Friday, 6 periods a day; consecutive periods of the same subject count as one class.\n* What was covered in each session, with per-subject history and text search.\n* Pending ideas for upcoming classes and a pinned note always at hand.\n* Course log as a PDF, handy for the end-of-year report or to plan next year.\n* Wizard to start each school year from scratch, saving the previous one first.\n* Optional alarm and automatic backup every two weeks in Downloads.\n\nNo internet, no accounts: your data stays on your phone.\n\nThe app is in Spanish.\n",
+          "es": "Para llevar al día lo que das en cada clase. Al abrirla ves las clases de hoy según tu horario, con lo que apuntaste la última vez de cada módulo para seguir donde lo dejaste.\n\n* Horario semanal de lunes a viernes, 6 horas al día; las horas seguidas del mismo módulo cuentan como una sola clase.\n* Lo visto en cada sesión, con historial por módulo y buscador de texto.\n* Ideas pendientes para las próximas clases y una nota fija siempre a mano.\n* Registro del curso en PDF, útil para la memoria o para preparar el curso siguiente.\n* Asistente para empezar cada curso de cero, guardando antes el anterior.\n* Alarma opcional y copia de seguridad automática cada dos semanas en Descargas.\n\nSin internet ni cuentas: los datos solo están en tu móvil.\n"
+        }
+      },
+      "versions": {
+        "102d51a17b8beed60891c1026084e8e7c08b148b12df4077bd5b2efbf2780d91": {
+          "added": 1798212451000,
+          "file": {
+            "name": "/com.seguimiento.clases_28.apk",
+            "sha256": "102d51a17b8beed60891c1026084e8e7c08b148b12df4077bd5b2efbf2780d91",
+            "size": 2564465
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.0.0",
+            "versionCode": 28,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "Aulix 2.0:\n• On an open foldable or a tablet, classes on one side and the subject's log and ideas on the other. Also in Subjects.\n• Larger, more widely spaced buttons to edit and delete notes.\n• Class hours and the menu are no longer cut off with the largest font size.\n• The app is four times smaller and uses up-to-date libraries.\n",
+            "es": "Aulix 2.0:\n• Con el Fold abierto o en una tablet, las clases a un lado y el registro y las ideas del módulo al otro. También en Módulos.\n• Botones más grandes y separados para editar y borrar anotaciones.\n• Con la letra del móvil al máximo ya no se cortan las horas ni el menú.\n• La app ocupa cuatro veces menos y usa bibliotecas actuales.\n"
+          }
+        }
+      }
+    },
+    "com.visor.archivos": {
+      "metadata": {
+        "lastUpdated": 1798202647000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/1.png",
+                "sha256": "21833f10a8fda6e70cfa708c78d22d389f13fb9110c3c7d345e3a91958d0aef7",
+                "size": 331883
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/2.png",
+                "sha256": "d8da45ab934797e8a50cfea47cb7bbed714de0bbba4ef9f47ffe6c785ba13474",
+                "size": 219568
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/3.png",
+                "sha256": "9eff6b26acaae78bd52972105156cb3834ed74505df0b7217dbe597ad7ec2936",
+                "size": 317144
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/4.png",
+                "sha256": "4accd9c52cfd921f4e25b33335bb4f3d4112acfb6622a4bc69b47bb33dd2af60",
+                "size": 191577
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/5.png",
+                "sha256": "d02b7d36098f57fd1a0c55b517f218c9977ce5c492fde852d1361aa66f38bfc5",
+                "size": 264830
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/6.png",
+                "sha256": "17b5cb1782c401b513e6a5b71fb69bf0a99ce8ce2c9eebbd27c2d798ca21620a",
+                "size": 138329
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/7.png",
+                "sha256": "3944681a0e86d2eadad7ae7842dbb7001f85b9d5679780f1789a049b59619626",
+                "size": 118567
+              }
+            ],
+            "es": [
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/1.png",
+                "sha256": "3cac6ae73a0a12f6adf84931b58d3959dbebaf133954be4bd8c64e8c981ad854",
+                "size": 331083
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/2.png",
+                "sha256": "d27f06e6663c27184b0854a7d20c49baa767654495175c96114484c510772356",
+                "size": 234293
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/3.png",
+                "sha256": "204b8636c7e3b55728da00b02a3079cd6a9f8f51aedb23595ab02653f1b4cdc4",
+                "size": 216729
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/4.png",
+                "sha256": "98b9adf18f4d78bc2d4324e894467b89e31240686ed832e0e97a28cfe5ddf658",
+                "size": 212164
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/5.png",
+                "sha256": "6d2addec16a04436a746522f498eca89620b6618ffd2860ff0d8d570dac1c473",
+                "size": 264172
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/6.png",
+                "sha256": "c0dcbed017ff553c171c316f3f9f37eadae505b04407de93090eb5dd8d1289d5",
+                "size": 138612
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/7.png",
+                "sha256": "86721033380de7afedf6d6a384e17d4a2de5b8c805c8b083ff7d4e3ad9e19dc0",
+                "size": 120411
+              }
+            ]
+          }
+        },
+        "summary": {
+          "en-US": "Opens almost any file and saves new text files",
+          "es": "Abre casi cualquier archivo y guarda textos nuevos"
+        },
+        "description": {
+          "en-US": "Visor opens files to read them, without changing them, and saves new text files. It asks for no permissions and doesn't use the internet.\n\n* Text and code with syntax colors, JSON, CSV and Markdown.\n* ePub books with a shelf, vertical or paged reading, notes you can export as Markdown, and read aloud (also with the screen off).\n* PDF, with dark mode.\n* Office and LibreOffice documents, sheets and presentations (DOCX, XLSX, PPTX, ODT, ODS, ODP).\n* New text: write or paste something from another app and save it as a file (.txt, .md, .html and others).\n* Images, chess games in PGN and a hex view of any file.\n\nIt opens from “Open with” or “Share” in other apps, or from its own recents list. Available in English and Spanish.\n",
+          "es": "Visor abre archivos para leerlos, sin modificarlos, y guarda textos nuevos. No pide permisos ni usa internet.\n\n* Texto y código con colores, JSON, CSV y Markdown.\n* Libros ePub con estantería, lectura vertical o por páginas, notas que se exportan en Markdown y lectura en voz alta (también con la pantalla apagada).\n* PDF, con modo oscuro.\n* Documentos, hojas y presentaciones de Office y LibreOffice (DOCX, XLSX, PPTX, ODT, ODS, ODP).\n* Texto nuevo: escribir o pegar algo de otra app y guardarlo como archivo (.txt, .md, .html y otros).\n* Imágenes, partidas de ajedrez en PGN y vista hexadecimal de cualquier archivo.\n\nSe abre desde «Abrir con» o «Compartir» de otras apps, o desde su propia lista de recientes. En español y en inglés.\n"
+        }
+      },
+      "versions": {
+        "0bf371921a480116c2475ef4b8e47b151c8a3840a8d5dc4c92b5a3b5bd151b44": null,
+        "3c3104bd557fc6de58c592b2af525f1b3beeb15418006d166336425880ebeb96": null,
+        "7d1ed853d6753d9cd4448b12b0e16b0d032170e3a62448884603c613f923e45d": {
+          "added": 1798202647000,
+          "file": {
+            "name": "/com.visor.archivos_22.apk",
+            "sha256": "7d1ed853d6753d9cd4448b12b0e16b0d032170e3a62448884603c613f923e45d",
+            "size": 2337379
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.1.0",
+            "versionCode": 22,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• New text: write or paste something from another app and save it as .txt, .md, .html, .json, .csv, .pgn or any other extension.\n• Share text with Visor to save or edit it.\n• Automatic draft: nothing is lost if the app closes.\n• HTML and other files with lots of highlighting open much faster.\n• Floating buttons are now read by TalkBack.\n",
+            "es": "• Texto nuevo: escribe o pega algo de otra app y guárdalo como .txt, .md, .html, .json, .csv, .pgn u otra extensión.\n• Comparte un texto con Visor y guárdalo o edítalo.\n• Borrador automático: no se pierde al cerrar la app.\n• Los HTML y otros archivos con muchos colores se abren mucho más rápido.\n• Los botones flotantes ya se leen con TalkBack.\n"
+          }
+        },
+        "9fa6cff04aaad97c48fbc958836978aeced49379f8b5dff97bf796ed03566bd9": {
+          "added": 1797938280000,
+          "file": {
+            "name": "/com.visor.archivos_21.apk",
+            "sha256": "9fa6cff04aaad97c48fbc958836978aeced49379f8b5dff97bf796ed03566bd9",
+            "size": 2317439
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.0.0",
+            "versionCode": 21,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Large system font: wider cards and full labels in books and recents.\n• The ⋮ button no longer covers the title of books without a cover, and your progress is always visible.\nSince 1.0:\n• In English and Spanish.\n• Notes are highlighted in yellow.\n• Compact footer with the chapter.\n• Shelf and notes keep an automatic backup copy.\n• Better protection against damaged or malicious files.\n",
+            "es": "• Letra grande del sistema: tarjetas más anchas y etiquetas enteras en libros y recientes.\n• El botón ⋮ ya no tapa el título de los libros sin portada, y el porcentaje leído siempre se ve.\nDesde la 1.0:\n• En español y en inglés.\n• Las notas quedan resaltadas en amarillo.\n• Pie de página compacto con el capítulo.\n• Estantería y notas con copia automática.\n• Más protección frente a archivos dañados o maliciosos.\n"
+          }
+        }
+      }
+    }
+  }
+}

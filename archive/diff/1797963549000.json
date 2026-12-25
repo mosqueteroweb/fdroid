@@ -1,0 +1,82 @@
+{
+  "repo": {
+    "timestamp": 1798212451000
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    },
+    "com.habitos.libreta": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    },
+    "com.hermes.widgetuv": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    },
+    "com.seguimiento.clases": {
+      "metadata": {
+        "summary": null,
+        "description": null,
+        "lastUpdated": 1798212451000
+      }
+    },
+    "com.visor.archivos": {
+      "metadata": {
+        "summary": null,
+        "description": null,
+        "lastUpdated": 1798202647000
+      },
+      "versions": {
+        "0bf371921a480116c2475ef4b8e47b151c8a3840a8d5dc4c92b5a3b5bd151b44": {
+          "added": 1797723980000,
+          "file": {
+            "name": "/com.visor.archivos_19.apk",
+            "sha256": "0bf371921a480116c2475ef4b8e47b151c8a3840a8d5dc4c92b5a3b5bd151b44",
+            "size": 2313443
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.1.5",
+            "versionCode": 19,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

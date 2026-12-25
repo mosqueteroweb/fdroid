@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "timestamp": 1798212451000
+  },
+  "packages": {
+    "com.gasolineras.app": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    },
+    "com.habitos.libreta": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    },
+    "com.hermes.widgetuv": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    },
+    "com.seguimiento.clases": {
+      "metadata": {
+        "summary": null,
+        "description": null,
+        "lastUpdated": 1798212451000
+      }
+    },
+    "com.visor.archivos": {
+      "metadata": {
+        "summary": null,
+        "description": null
+      }
+    }
+  }
+}

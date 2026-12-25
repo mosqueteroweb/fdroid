@@ -1,0 +1,111 @@
+{
+  "repo": {
+    "timestamp": 1798212455000
+  },
+  "packages": {
+    "com.seguimiento.clases": {
+      "metadata": {
+        "lastUpdated": 1798212451000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/1.png",
+                "sha256": "f042fbfe62590c083c5fa4b9a6177101a8d1f30c2813a8bdc0e6678b734543ff",
+                "size": 200144
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/2.png",
+                "sha256": "129ddb0ad22b8ca9b0107efb82f5ddd56400d921fd38318b00c41218215d9d9a",
+                "size": 137507
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/3.png",
+                "sha256": "89ef6ee112807f280fc3f0e92584ac0898d5379a64b32cf234ff90c787a1e7e0",
+                "size": 211649
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/4.png",
+                "sha256": "7e98be1adaf3b0a56ab1ef945fc927f42ad07a064271ed92cb14c6c51ba91b8e",
+                "size": 153327
+              },
+              {
+                "name": "/com.seguimiento.clases/en-US/phoneScreenshots/5.png",
+                "sha256": "cadcef0855c20d7ec46a92e05e3f0d9c290444cb22f89707d0689c2b8b312252",
+                "size": 310888
+              }
+            ]
+          }
+        }
+      },
+      "versions": {
+        "102d51a17b8beed60891c1026084e8e7c08b148b12df4077bd5b2efbf2780d91": {
+          "added": 1798212451000,
+          "file": {
+            "name": "/com.seguimiento.clases_28.apk",
+            "sha256": "102d51a17b8beed60891c1026084e8e7c08b148b12df4077bd5b2efbf2780d91",
+            "size": 2564465
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.0.0",
+            "versionCode": 28,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "b89e5a285953e80c44a3842b3086934fe66fc7fdda74d3451125813c7e315555"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.seguimiento.clases.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "Aulix 2.0:\n• On an open foldable or a tablet, classes on one side and the subject's log and ideas on the other. Also in Subjects.\n• Larger, more widely spaced buttons to edit and delete notes.\n• Class hours and the menu are no longer cut off with the largest font size.\n• The app is four times smaller and uses up-to-date libraries.\n",
+            "es": "Aulix 2.0:\n• Con el Fold abierto o en una tablet, las clases a un lado y el registro y las ideas del módulo al otro. También en Módulos.\n• Botones más grandes y separados para editar y borrar anotaciones.\n• Con la letra del móvil al máximo ya no se cortan las horas ni el menú.\n• La app ocupa cuatro veces menos y usa bibliotecas actuales.\n"
+          }
+        }
+      }
+    }
+  }
+}
