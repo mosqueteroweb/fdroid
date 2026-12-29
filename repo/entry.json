@@ -1,0 +1,72 @@
+{
+  "timestamp": 1798537956000,
+  "version": 20002,
+  "index": {
+    "name": "/index-v2.json",
+    "sha256": "c8b3a18ac786fce87ea59190491101a18710ec56e5f225f05346b8efe9637428",
+    "size": 50255,
+    "numPackages": 5
+  },
+  "diffs": {
+    "1797937800000": {
+      "name": "/diff/1797937800000.json",
+      "sha256": "fd4cc7428c909b58393b0ad50203eb67797c3e62e827f1de65abda6a5456d8b5",
+      "size": 31213,
+      "numPackages": 5
+    },
+    "1797938284000": {
+      "name": "/diff/1797938284000.json",
+      "sha256": "9c23982b46195923f2cb189da85e1b56515df30df874c8b41f08c4c20e555d33",
+      "size": 31213,
+      "numPackages": 5
+    },
+    "1797939098000": {
+      "name": "/diff/1797939098000.json",
+      "sha256": "091659646228712a69301a623c0e3c1295e7b3704e4a968c8279382332185955",
+      "size": 28850,
+      "numPackages": 5
+    },
+    "1797963552000": {
+      "name": "/diff/1797963552000.json",
+      "sha256": "3491b830f5a6e4d09ea4ed81b22a51da872b76e719123e07c34bb49ffb1b391b",
+      "size": 26605,
+      "numPackages": 5
+    },
+    "1798202649000": {
+      "name": "/diff/1798202649000.json",
+      "sha256": "4f123c85bb5c8e7abab00cbf4edfb13efa02cddec2e0d2502407dd3a168dc916",
+      "size": 24411,
+      "numPackages": 5
+    },
+    "1798202748000": {
+      "name": "/diff/1798202748000.json",
+      "sha256": "fee6e71436816fbd4df0015c47586038286f5db21b17fde946222050ef131093",
+      "size": 22657,
+      "numPackages": 5
+    },
+    "1798207697000": {
+      "name": "/diff/1798207697000.json",
+      "sha256": "a7dc77cf5f76a378685d86564770e4bad9762e7c6e68c2654cf0ba2d00886e5d",
+      "size": 11756,
+      "numPackages": 2
+    },
+    "1798207709000": {
+      "name": "/diff/1798207709000.json",
+      "sha256": "a7dc77cf5f76a378685d86564770e4bad9762e7c6e68c2654cf0ba2d00886e5d",
+      "size": 11756,
+      "numPackages": 2
+    },
+    "1798212455000": {
+      "name": "/diff/1798212455000.json",
+      "sha256": "a34ea3f0b941a5133152164324c923cbc350dcb321f8043b2a588477257b9916",
+      "size": 7548,
+      "numPackages": 1
+    },
+    "1798535877000": {
+      "name": "/diff/1798535877000.json",
+      "sha256": "1e217561677d70612a88718c3ee1e91399087c2dec559cecfa89adc5974b97d5",
+      "size": 5301,
+      "numPackages": 1
+    }
+  }
+}

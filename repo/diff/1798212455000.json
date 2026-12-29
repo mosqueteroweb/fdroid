@@ -1,0 +1,184 @@
+{
+  "repo": {
+    "timestamp": 1798537956000
+  },
+  "packages": {
+    "com.visor.archivos": {
+      "metadata": {
+        "lastUpdated": 1798537954000,
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/1.png",
+                "sha256": "21833f10a8fda6e70cfa708c78d22d389f13fb9110c3c7d345e3a91958d0aef7",
+                "size": 331883
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/2.png",
+                "sha256": "d8da45ab934797e8a50cfea47cb7bbed714de0bbba4ef9f47ffe6c785ba13474",
+                "size": 219568
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/3.png",
+                "sha256": "9eff6b26acaae78bd52972105156cb3834ed74505df0b7217dbe597ad7ec2936",
+                "size": 317144
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/4.png",
+                "sha256": "4accd9c52cfd921f4e25b33335bb4f3d4112acfb6622a4bc69b47bb33dd2af60",
+                "size": 191577
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/5.png",
+                "sha256": "d02b7d36098f57fd1a0c55b517f218c9977ce5c492fde852d1361aa66f38bfc5",
+                "size": 264830
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/6.png",
+                "sha256": "e8751dae69c4de77d6c5b975c60c83434a0b00857c1daee34fb89a514f45237e",
+                "size": 178760
+              },
+              {
+                "name": "/com.visor.archivos/en-US/phoneScreenshots/7.png",
+                "sha256": "3944681a0e86d2eadad7ae7842dbb7001f85b9d5679780f1789a049b59619626",
+                "size": 118567
+              }
+            ],
+            "es": [
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/1.png",
+                "sha256": "3cac6ae73a0a12f6adf84931b58d3959dbebaf133954be4bd8c64e8c981ad854",
+                "size": 331083
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/2.png",
+                "sha256": "d27f06e6663c27184b0854a7d20c49baa767654495175c96114484c510772356",
+                "size": 234293
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/3.png",
+                "sha256": "204b8636c7e3b55728da00b02a3079cd6a9f8f51aedb23595ab02653f1b4cdc4",
+                "size": 216729
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/4.png",
+                "sha256": "98b9adf18f4d78bc2d4324e894467b89e31240686ed832e0e97a28cfe5ddf658",
+                "size": 212164
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/5.png",
+                "sha256": "6d2addec16a04436a746522f498eca89620b6618ffd2860ff0d8d570dac1c473",
+                "size": 264172
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/6.png",
+                "sha256": "cd8728cd58cf209abcbb13a74d82439e8ce4fcaa477d28c6ea5db521d95417e8",
+                "size": 177813
+              },
+              {
+                "name": "/com.visor.archivos/es/phoneScreenshots/7.png",
+                "sha256": "86721033380de7afedf6d6a384e17d4a2de5b8c805c8b083ff7d4e3ad9e19dc0",
+                "size": 120411
+              }
+            ]
+          }
+        }
+      },
+      "versions": {
+        "9fa6cff04aaad97c48fbc958836978aeced49379f8b5dff97bf796ed03566bd9": null,
+        "581fa03c5e7bb5b23d14832d0f7fdbab7ad5f6e1507b8e043292ccc6152a1013": null,
+        "65b95dccbfc969dbab29bcae10a6d55f6ac5fa2a16b91068574d0cf0d85f753f": {
+          "added": 1798537954000,
+          "file": {
+            "name": "/com.visor.archivos_24.apk",
+            "sha256": "65b95dccbfc969dbab29bcae10a6d55f6ac5fa2a16b91068574d0cf0d85f753f",
+            "size": 2354819
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.2.1",
+            "versionCode": 24,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• The heart is always on each book's cover: tap to add it to favorites, tap again to remove it, with “Undo”.\n",
+            "es": "• El corazón está siempre en la portada de cada libro: un toque lo hace favorito y otro lo quita, con «Deshacer».\n"
+          }
+        },
+        "3e1a423218146715dadd2acdb690bc8b4dae182b521cdabc4e8296deafa5ad7e": {
+          "added": 1798535875000,
+          "file": {
+            "name": "/com.visor.archivos_23.apk",
+            "sha256": "3e1a423218146715dadd2acdb690bc8b4dae182b521cdabc4e8296deafa5ad7e",
+            "size": 2354519
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.2.0",
+            "versionCode": 23,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "922ae6e3bf140e15c1d0d965481b94f9977a9ec10f1edf93683296abf55221ec"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.visor.archivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Continue reading: your current book, always at the top of the shelf. Opening Visor from its icon takes you straight to it.\n• Favorites: marked with a heart and always first.\n• Finished books: green check on the cover, at the end or by hand.\n• New “Recently added” order, now the default.\n• A book whose last chapter fits on one screen now reaches 100%.\n",
+            "es": "• Seguir leyendo: el libro que tienes a medias, siempre arriba en la estantería. Al abrir Visor desde su icono, vas directo a él.\n• Favoritos: con un corazón y siempre delante.\n• Leídos: con un check verde sobre la portada, al terminar o a mano.\n• Nuevo orden «Últimos añadidos», que ahora es el normal.\n• Un libro cuyo último capítulo cabe en una pantalla ya llega al 100 %.\n"
+          }
+        }
+      }
+    }
+  }
+}

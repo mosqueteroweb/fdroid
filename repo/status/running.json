@@ -1,0 +1,59 @@
+{
+  "antiFeatures": {},
+  "apksigner": "/opt/homebrew/share/android-commandlinetools/build-tools/36.1.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/homebrew/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798537958880,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "137b0d125cbad2ea1946e8dbf69e752d619c2993",
+    "isDirty": true,
+    "modifiedFiles": [
+      "metadata/com.visor.archivos.yml",
+      "metadata/com.visor.archivos/en-US/phoneScreenshots/6.png",
+      "metadata/com.visor.archivos/es/phoneScreenshots/6.png"
+    ],
+    "untrackedFiles": [
+      "metadata/com.visor.archivos/en-US/changelogs/24.txt",
+      "metadata/com.visor.archivos/es/changelogs/24.txt"
+    ]
+  },
+  "jarsigner": "/opt/homebrew/opt/openjdk@17/bin/jarsigner",
+  "keytool": "/opt/homebrew/opt/openjdk@17/bin/keytool",
+  "needsUpdate": [
+    "com.gasolineras.app",
+    "com.habitos.libreta",
+    "com.hermes.widgetuv",
+    "com.seguimiento.clases",
+    "com.visor.archivos"
+  ],
+  "noPackages": [
+    "com.gasolineras.app",
+    "com.habitos.libreta"
+  ],
+  "noUpdateCheck": [
+    "com.gasolineras.app",
+    "com.habitos.libreta",
+    "com.hermes.widgetuv",
+    "com.seguimiento.clases",
+    "com.visor.archivos"
+  ],
+  "stages": {
+    "archive_old_apks archive": 1798537954327,
+    "delete_disabled_builds": 1798537954011,
+    "index.make archive": 1798537954328,
+    "index.make repo": 1798537956872,
+    "prepare_apps archive": 1798537954328,
+    "prepare_apps repo": 1798537956377,
+    "process_apks": 1798537954011,
+    "read_added_date_from_all_apks": 1798537954327,
+    "remove_apks": 1798537954323,
+    "scan_repo_files": 1798537954322
+  },
+  "startTimestamp": 1798534353000,
+  "subcommand": "update"
+}
